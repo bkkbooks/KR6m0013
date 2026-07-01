@@ -1,0 +1,252 @@
+canonical_identifier: bkk:krp/KR6m0013/v1
+canonical_location: https://kanripo.org/bkk/KR6m0013/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 百論疏
+  identifiers:
+    alt_id:
+    - T42n1827
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T42/T42n1827.xml
+    old_id: T42n1827
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 原
+  label: 原
+  source_xml_id: wit1
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6m0013_000.yaml, hash: 'sha256:695cedaf638c5f3a2f27956ba5b1ddcfb754cb8dec98a8bbf28f0e7e1b176e0e'}
+  - {seq: 2, filename: KR6m0013_002.yaml, hash: 'sha256:c113c08a909138c71ddae6ac1e829ffd8c649ba0b31bf036516288d326fe54c4'}
+  - {seq: 3, filename: KR6m0013_003.yaml, hash: 'sha256:0cffec8dda3bfbe581e23cef780163ca326921bcd95db4dcd2f8c64bac27fa17'}
+  - {seq: 4, filename: KR6m0013_004.yaml, hash: 'sha256:b1d5d2686064c220d82e478b8bb29de07a0df631469e47920c58b2fa6666d39b'}
+  - {seq: 5, filename: KR6m0013_005.yaml, hash: 'sha256:1d7635c5a379d96d6e792348f1f1ef830b04209548db5624dd75726e5032a936'}
+  - {seq: 6, filename: KR6m0013_006.yaml, hash: 'sha256:f89a185ca17452ee913be14345733b90ff19abb23af2a0b90f86b2eee8461515'}
+  - {seq: 7, filename: KR6m0013_007.yaml, hash: 'sha256:81eb6eda1df1eaef831c2263e7eb61d84cad3c3c0015b1cf9398bdbcc3ade086'}
+  - {seq: 8, filename: KR6m0013_008.yaml, hash: 'sha256:2789b45ad77c62ff9d8ba178d2c962a215a2fc97faf5be8e5cd568fdd1d182a4'}
+  - {seq: 9, filename: KR6m0013_009.yaml, hash: 'sha256:270a2177de7aaa4d8aa5725ae3bdf29cb242ea8f4cc6d42c67ea657f692edc3d'}
+  - {seq: 10, filename: KR6m0013_010.yaml, hash: 'sha256:95ffcc03baeabe5db8a0f3c6e5ecb6908c35730a43dd545b11fb0fe6676a78a4'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6m0013_000.markers.yaml, hash: 'sha256:7c09bc31ad321bcbfa159579aff109baf5c0205f2bbcc4b749fb7d426de7ab50'}
+  - {seq: 2, role: markers, filename: assets/KR6m0013_002.markers.yaml, hash: 'sha256:846eb1fd8bb0937e52333e49bcbed32284370e35dd935517a89c67bee2077969'}
+  - {seq: 3, role: markers, filename: assets/KR6m0013_003.markers.yaml, hash: 'sha256:f006794cbbd4ca7e7f06f6651b6c9ff2c91002bc230f444801a212db05ea7104'}
+  - {seq: 4, role: markers, filename: assets/KR6m0013_004.markers.yaml, hash: 'sha256:4623368d10c4d1cc8c59c25e7bedb933e28b89ed7f096ef85b859207b4f77da4'}
+  - {seq: 5, role: markers, filename: assets/KR6m0013_005.markers.yaml, hash: 'sha256:a4819440e18770a2dbfdc63545d3515cc50c87fe57a665f97b5d33ed1cadb338'}
+  - {seq: 6, role: markers, filename: assets/KR6m0013_006.markers.yaml, hash: 'sha256:effae8db67c25cd13faae24328febebf7a505318665aba5ab1b97b0a02611136'}
+  - {seq: 7, role: markers, filename: assets/KR6m0013_007.markers.yaml, hash: 'sha256:468d92c1e4fe544e2b311b02b19d2f76668d6a94154a3e6acb2ffa95536ab88c'}
+  - {seq: 8, role: markers, filename: assets/KR6m0013_008.markers.yaml, hash: 'sha256:6c48f4309f3676d44dbedf74eb1c4b8fdef92cc0481853b61f8d7588ab2029b3'}
+  - {seq: 9, role: markers, filename: assets/KR6m0013_009.markers.yaml, hash: 'sha256:cf1b48d90bb6bf57fd926ee15ae307d1822b0cd23aa3d77046ad8766807ba19e'}
+  - {seq: 10, role: markers, filename: assets/KR6m0013_010.markers.yaml, hash: 'sha256:df50c7e1a0d10ae54807a2b606beb8af828b57159b7f5021fcf32575919d34c6'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6m0013_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 百論序疏
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0013_T_001a-juan-start
+    span:
+    - body
+    - 0
+    - 2377
+  label: 百論疏卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0013_T_001a-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 1 捨罪福品(上之上-上之下)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6m0013_T_001b-juan-start
+    span:
+    - body
+    - 0
+    - 14156
+  label: 百論疏卷上之餘
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6m0013_T_001c-juan-start
+    span:
+    - body
+    - 0
+    - 15443
+  label: 百論疏卷上之餘
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6m0013_T_002a-juan-start
+    span:
+    - body
+    - 0
+    - 15688
+  label: 百論疏卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6m0013_T_002a-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 2 破神品(中之上)
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6m0013_T_002b-juan-start
+    span:
+    - body
+    - 0
+    - 14220
+  label: 百論疏卷中之餘
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6m0013_T_002b-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 3 破一品(中之中)
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6m0013_T_002b-mulu-2
+    span:
+    - body
+    - 8120
+    - 8120
+  label: 4 破異品(中之中)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6m0013_T_002c-juan-start
+    span:
+    - body
+    - 0
+    - 9818
+  label: 百論疏卷中之餘
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6m0013_T_002c-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 5 破情品(中之下)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6m0013_T_002c-mulu-2
+    span:
+    - body
+    - 3414
+    - 3414
+  label: 6 破塵品(中之下)
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6m0013_T_003a-juan-start
+    span:
+    - body
+    - 0
+    - 10115
+  label: 百論疏卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6m0013_T_003a-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 7 破因中有果品(下之上)
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6m0013_T_003a-mulu-2
+    span:
+    - body
+    - 4711
+    - 4711
+  label: 8 破因中無果品(下之上)
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6m0013_T_003b-juan-start
+    span:
+    - body
+    - 0
+    - 10805
+  label: 百論疏卷下之餘
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6m0013_T_003b-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 9 破常品(下之中)
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6m0013_T_003c-juan-start
+    span:
+    - body
+    - 0
+    - 11929
+  label: 百論疏卷下之餘
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6m0013_T_003c-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 10 破空品(下之下)
+  type: mulu
+  level: 1
+hash: sha256:9c5db0c6129579c9d9b51d798aaffcf49da1cb48d6637a590d87ad467982b499
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
