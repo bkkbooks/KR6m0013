@@ -8,8 +8,8 @@ body:
   hash: sha256:fe7aca529a37f3734e048f1b51ed16ff2654f3201931fc5dc515eddc29108cf4
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 百論疏卷下, id: KR6m0013_T_003a-juan-start, juan_n: 003a, jhead: 百論疏卷下}
-  - {type: 品, offset: 4, content: 7 破因中有果品(下之上), id: KR6m0013_T_003a-mulu-1, level: '1'}
-  - {type: 品, offset: 4711, content: 8 破因中無果品(下之上), id: KR6m0013_T_003a-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 4, content: 7 破因中有果品(下之上), id: KR6m0013_T_003a-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 4711, content: 8 破因中無果品(下之上), id: KR6m0013_T_003a-mulu-2, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 10115, content: 百論疏卷下之上, id: KR6m0013_T_003a-juan-end, juan_n: 003a, jhead: 百論疏卷下之上}
 metadata:
   title: 百論疏
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1827.xml
     old_id: T42n1827
-hash: sha256:be9dd32be84a1d0cd4cbdf90cccf2ec3596c0f56040e9161378926a0423c1a89
+hash: sha256:e7c8408757c16b325e51ddb7c72897ef18a04b2b53c950fd7258fed4d5102c9b

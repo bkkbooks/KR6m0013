@@ -8,7 +8,7 @@ body:
   hash: sha256:9ae575b5968dd083beb32b9b63d0a05bdc5fbfc07f066426cc06b5919154bf7d
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 百論疏卷中, id: KR6m0013_T_002a-juan-start, juan_n: 002a, jhead: 百論疏卷中}
-  - {type: 品, offset: 4, content: 2 破神品(中之上), id: KR6m0013_T_002a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 4, content: 2 破神品(中之上), id: KR6m0013_T_002a-mulu-1, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 15688, content: 百論疏卷中終, id: KR6m0013_T_002a-juan-end, juan_n: 002a, jhead: 百論疏卷中終}
 metadata:
   title: 百論疏
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1827.xml
     old_id: T42n1827
-hash: sha256:35e7825d5629cd01aedfd0074c47a0f41a583f98efdd8dc902bf0b68666233d7
+hash: sha256:5e09b6919c4e0028c87b5747fddafe2b6dd073205245cb71e1adf50de431212e

@@ -5,9 +5,8 @@ markers:
   body:
   - {type: line-break, offset: 0, content: '', id: KR6m0013_T_002a-0260a20, ed: T, 'n': 0260a20}
   - {type: line-break, offset: 0, content: '', id: KR6m0013_T_002a-0260a21, ed: T, 'n': 0260a21}
-  - {type: xml-element, offset: 0, content: '', id: KR6m0013_T_005-bkkxmlele1, name: byline, role: open, attrs: {'cb:type': author}}
-  - {type: xml-element, offset: 4, content: '', id: KR6m0013_T_005-bkkxmlele2, name: byline, role: close, attrs: {'cb:type': author}}
   - {type: line-break, offset: 4, content: '', id: KR6m0013_T_002a-0260a22, ed: T, 'n': 0260a22}
+  - {type: voice, offset: 4, id: h1, length: 5, name: head, source: xml, path: [1]}
   - {type: line-break, offset: 9, content: '', id: KR6m0013_T_002a-0260a23, ed: T, 'n': 0260a23}
   - {type: xml-element, offset: 9, content: '', id: pT42p0260a2301, name: p, role: open, attrs: {'xml:id': pT42p0260a2301}}
   - {type: punctuation, offset: 21, content: ：, id: KR6m0013_T_005-bkkpn1}
@@ -3984,4 +3983,4 @@ markers:
   - {type: line-break, offset: 15688, content: '', id: KR6m0013_T_002a-0270c19, ed: T, 'n': 0270c19}
   - {type: line-break, offset: 15688, content: '', id: KR6m0013_T_002a-0270c20, ed: T, 'n': 0270c20}
   back: []
-hash: sha256:3431c0da6c033942a5de1c0d3e3c9dede094cfc57dec3298f713b361da4cff4f
+hash: sha256:d888f42df791dd8288b229e643ef6bad9fc506be94c5fd5813b3a5b6babe93b7
